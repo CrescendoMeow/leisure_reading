@@ -24,6 +24,7 @@
 - 我今天才知道，Javier is the Spanish spelling of the masculine name Xavier.
 - 当我意识到“强生”和“约翰逊”都对应同一个单词(Johnson)之后，瞬间对某家日化用品公司去魅了。
 - 我最近才知道Joe,Joey,Joseph都是同一个名字。
+- 话说，Jonathan是Jo-Nathan吗？
 - 每当我想到Julian（于连）和Juliet（茱丽叶）是同名不同款的时候，那两个虚拟的时空，便在我的头脑里，串台了。
 - 当我知道laurel是“月桂 桂冠”的意思之后，就莫名觉得Laura这个名字很美。另外，laureate也是这个词源。
 - 当我知道mason本来是“石匠”，Freemasonry(共济会)起源于"石匠行业协会"之后，就觉得“梅森”这个姓特别接地气。另外，共济会的Logo是尺规，这是西方版的墨家么？
