@@ -41,7 +41,7 @@
 ### Homophonic Pair of English and Chinese Names
 | English Name 	| Chinese Name 	| Notes 	|
 |--------------	|--------------	|-------	|
-| Birch        	| 伯禽           |       ｜
+| Birch        	| 伯禽          |       ｜
 | Eason        	| 以琛, 忆莘       |       	|
 | Geoffrey      | 格非           |       	|
 | Herald        | 海若 (海瑞?)    |       	|
